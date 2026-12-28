@@ -23,7 +23,7 @@ copy .env.example .env
 # add your GEMINI_API_KEY in .env
 py -m flask --app app run --host=0.0.0.0 --port=5000
 ```
-Open (https://sensor-intensity-projects-admission.trycloudflare.com)
+Open (http://127.0.0.1:5000/)
 
 ## Team
 Joshitha, Kowshika, Deju
